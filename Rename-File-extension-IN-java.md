@@ -1,7 +1,6 @@
-public void File_Format_Converter(String filepath, String convertion_format) {
+	public void File_Format_Converter(String filepath, String convertion_format) {
 		try {
 			String[] path = filepath.split("\\.[^\\.]*$");
-
 			if (convertion_format.equalsIgnoreCase("zip")) {
 				/* if (path[path.length - 1].equalsIgnoreCase("docx")) */{
 					File oldfile = new File(filepath);
